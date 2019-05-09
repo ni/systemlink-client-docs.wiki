@@ -122,22 +122,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to read a [Bool](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag's current and
-aggregate values using an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
+Wraps the ability to read a [Bool](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag's current and
+aggregate values using an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-BoolTagValueReader-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(reader,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [Bool](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag.
+Initializes an instance. The tag must be a [Bool](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
 
 ##### Exceptions
 
@@ -152,13 +152,13 @@ Initializes an instance. The tag must be a [Bool](Tag.md#F-NationalInstruments-S
 ##### Summary
 
 Initializes an instance. Tag reads will fail if `path` does
-not identify an existing [Bool](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag.
+not identify an existing [Bool](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose value will be read. |
 
 ##### Exceptions
@@ -177,22 +177,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to write a [Bool](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag's value
-using an [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
+Wraps the ability to write a [Bool](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag's value
+using an [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-BoolTagValueWriter-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagWriter,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(writer,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [Bool](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag.
+Initializes an instance. The tag must be a [Bool](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
 
 ##### Exceptions
 
@@ -207,13 +207,13 @@ Initializes an instance. The tag must be a [Bool](Tag.md#F-NationalInstruments-S
 ##### Summary
 
 Initializes an instance. Tag writes will fail if `path`
-does not identify an existing [Bool](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag.
+does not identify an existing [Bool](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Bool 'NationalInstruments.SystemLink.Clients.Tag.DataType.Bool') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag to associate with the value. |
 
 ##### Exceptions
@@ -232,22 +232,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to read a [DateTime](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag's current and
-aggregate values using an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
+Wraps the ability to read a [DateTime](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag's current and
+aggregate values using an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-DateTimeTagValueReader-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(reader,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [DateTime](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag.
+Initializes an instance. The tag must be a [DateTime](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
 
 ##### Exceptions
 
@@ -262,13 +262,13 @@ Initializes an instance. The tag must be a [DateTime](Tag.md#F-NationalInstrumen
 ##### Summary
 
 Initializes an instance. Tag reads will fail if `path` does
-not identify an existing [DateTime](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag.
+not identify an existing [DateTime](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose value will be read. |
 
 ##### Exceptions
@@ -287,22 +287,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to write a [DateTime](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag's value
-using an [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
+Wraps the ability to write a [DateTime](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag's value
+using an [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-DateTimeTagValueWriter-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagWriter,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(writer,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [DateTime](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag.
+Initializes an instance. The tag must be a [DateTime](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
 
 ##### Exceptions
 
@@ -317,13 +317,13 @@ Initializes an instance. The tag must be a [DateTime](Tag.md#F-NationalInstrumen
 ##### Summary
 
 Initializes an instance. Tag writes will fail if `path`
-does not identify an existing [DateTime](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag.
+does not identify an existing [DateTime](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-DateTime 'NationalInstruments.SystemLink.Clients.Tag.DataType.DateTime') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag to associate with the value. |
 
 ##### Exceptions
@@ -342,8 +342,8 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Represents the aggregate values for [Double](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double')
-tags that have [CollectAggregates](Tag.md#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true.
+Represents the aggregate values for [Double](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double')
+tags that have [CollectAggregates](Tag#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true.
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-DoubleTagAggregates-#ctor-System-Int32,System-Double,System-Double,System-Double-'></a>
 ### #ctor(count,min,max,mean) `constructor`
@@ -384,22 +384,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to read a [Double](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag's current and
-aggregate values using an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
+Wraps the ability to read a [Double](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag's current and
+aggregate values using an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-DoubleTagValueReader-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(reader,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [Double](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag.
+Initializes an instance. The tag must be a [Double](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
 
 ##### Exceptions
 
@@ -414,13 +414,13 @@ Initializes an instance. The tag must be a [Double](Tag.md#F-NationalInstruments
 ##### Summary
 
 Initializes an instance. Tag reads will fail if `path` does
-not identify an existing [Double](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag.
+not identify an existing [Double](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose value will be read. |
 
 ##### Exceptions
@@ -439,22 +439,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to write a [Double](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag's value
-using an [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
+Wraps the ability to write a [Double](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag's value
+using an [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-DoubleTagValueWriter-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagWriter,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(writer,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [Double](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag.
+Initializes an instance. The tag must be a [Double](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
 
 ##### Exceptions
 
@@ -469,13 +469,13 @@ Initializes an instance. The tag must be a [Double](Tag.md#F-NationalInstruments
 ##### Summary
 
 Initializes an instance. Tag writes will fail if `path`
-does not identify an existing [Double](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag.
+does not identify an existing [Double](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Double 'NationalInstruments.SystemLink.Clients.Tag.DataType.Double') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag to associate with the value. |
 
 ##### Exceptions
@@ -494,8 +494,8 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Represents the aggregate values for [Int32](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32')
-tags that have [CollectAggregates](Tag.md#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true.
+Represents the aggregate values for [Int32](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32')
+tags that have [CollectAggregates](Tag#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true.
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-Int32TagAggregates-#ctor-System-Int32,System-Int32,System-Int32,System-Double-'></a>
 ### #ctor(count,min,max,mean) `constructor`
@@ -536,22 +536,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to read a [Int32](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag's current and
-aggregate values using an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
+Wraps the ability to read a [Int32](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag's current and
+aggregate values using an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-Int32TagValueReader-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(reader,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [Int32](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag.
+Initializes an instance. The tag must be a [Int32](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
 
 ##### Exceptions
 
@@ -566,13 +566,13 @@ Initializes an instance. The tag must be a [Int32](Tag.md#F-NationalInstruments-
 ##### Summary
 
 Initializes an instance. Tag reads will fail if `path` does
-not identify an existing [Int32](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag.
+not identify an existing [Int32](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose value will be read. |
 
 ##### Exceptions
@@ -591,22 +591,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to write an [Int32](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag's value
-using an [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
+Wraps the ability to write an [Int32](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag's value
+using an [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-Int32TagValueWriter-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagWriter,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(writer,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be an [Int32](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag.
+Initializes an instance. The tag must be an [Int32](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
 
 ##### Exceptions
 
@@ -621,13 +621,13 @@ Initializes an instance. The tag must be an [Int32](Tag.md#F-NationalInstruments
 ##### Summary
 
 Initializes an instance. Tag writes will fail if `path`
-does not identify an existing [Int32](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag.
+does not identify an existing [Int32](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Int32 'NationalInstruments.SystemLink.Clients.Tag.DataType.Int32') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag to associate with the value. |
 
 ##### Exceptions
@@ -647,7 +647,7 @@ NationalInstruments.SystemLink.Clients.Tag.Core
 ##### Summary
 
 Represents the ability to read the value of a generic non-numeric tag
-using an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader'). This is an abstract class. Instantiate
+using an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader'). This is an abstract class. Instantiate
 a value reader specific to the data type of the tag to read, such as
 [BoolTagValueReader](#T-NationalInstruments-SystemLink-Clients-Tag-Values-BoolTagValueReader 'NationalInstruments.SystemLink.Clients.Tag.Values.BoolTagValueReader').
 
@@ -662,9 +662,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose values will be read. |
-| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose values will be read. |
+| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
 
 ##### Exceptions
 
@@ -672,7 +672,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tag` is not a tag of the required type with a valid path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `reader` or `tag` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-NonNumericTagValueReader`1-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### #ctor(reader,path,dataType) `constructor`
@@ -685,9 +685,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose values will be read. |
-| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
+| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
 
 ##### Exceptions
 
@@ -695,7 +695,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is not a valid tag path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `reader` or `path` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-NonNumericTagValueReader`1-DeserializeValue-NationalInstruments-SystemLink-Clients-Tag-Core-SerializedTagWithAggregates,NationalInstruments-SystemLink-Clients-Tag-Values-TagAggregates@-'></a>
 ### DeserializeValue() `method`
@@ -736,7 +736,7 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 ##### Summary
 
 Represents the aggregate values for a numeric tag type
-that has [CollectAggregates](Tag.md#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true.
+that has [CollectAggregates](Tag#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true.
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-NumericTagAggregates-#ctor-System-Int32,System-Double-'></a>
 ### #ctor(count,mean) `constructor`
@@ -769,7 +769,7 @@ NationalInstruments.SystemLink.Clients.Tag.Core
 ##### Summary
 
 Represents the ability to read the value of a generic numeric tag
-using an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader'). This is an abstract class. Instantiate
+using an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader'). This is an abstract class. Instantiate
 a value reader specific to the data type of the tag to read, such as
 [DoubleTagValueReader](#T-NationalInstruments-SystemLink-Clients-Tag-Values-DoubleTagValueReader 'NationalInstruments.SystemLink.Clients.Tag.Values.DoubleTagValueReader').
 
@@ -784,9 +784,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose values will be read. |
-| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose values will be read. |
+| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
 
 ##### Exceptions
 
@@ -794,7 +794,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tag` is not a tag of the required type with a valid path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `reader` or `tag` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-NumericTagValueReader`2-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### #ctor(reader,path,dataType) `constructor`
@@ -807,9 +807,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose values will be read. |
-| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
+| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
 
 ##### Exceptions
 
@@ -817,7 +817,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is not a valid tag path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `reader` or `path` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-NumericTagValueReader`2-CreateAggregates-System-Int32,`0,`0,System-Double-'></a>
 ### CreateAggregates(count,min,max,mean) `method`
@@ -894,7 +894,7 @@ Initializes an instance with value only.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag associated with the value. |
-| type | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The type of the value serialized as a string. |
+| type | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The type of the value serialized as a string. |
 | value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The value serialized as a string. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-SerializedTagWithAggregates-#ctor-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType,System-String,System-DateTimeOffset-'></a>
@@ -909,7 +909,7 @@ Initializes an instance with value and timestamp.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag associated with the value. |
-| type | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The type of the value serialized as a string. |
+| type | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The type of the value serialized as a string. |
 | value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The value serialized as a string. |
 | timestamp | [System.DateTimeOffset](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTimeOffset 'System.DateTimeOffset') | The timestamp associated with the value. |
 
@@ -925,7 +925,7 @@ Initializes an instance with value and aggregates.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag associated with the value. |
-| type | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The type of the value serialized as a string. |
+| type | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The type of the value serialized as a string. |
 | value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The value serialized as a string. |
 | count | [System.Nullable{System.Int32}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Nullable 'System.Nullable{System.Int32}') | The number of times the tag has been written, or null if
 the tag is not collecting aggregates. |
@@ -951,7 +951,7 @@ Initializes an instance with value, timestamp, and aggregates.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag associated with the value. |
-| type | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The type of the value serialized as a string. |
+| type | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The type of the value serialized as a string. |
 | value | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The value serialized as a string. |
 | timestamp | [System.DateTimeOffset](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.DateTimeOffset 'System.DateTimeOffset') | The timestamp associated with the value. |
 | count | [System.Nullable{System.Int32}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Nullable 'System.Nullable{System.Int32}') | The number of times the tag has been written, or null if
@@ -1038,22 +1038,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to read a [String](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag's current and
-aggregate values using an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
+Wraps the ability to read a [String](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag's current and
+aggregate values using an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-StringTagValueReader-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(reader,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [String](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag.
+Initializes an instance. The tag must be a [String](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
 
 ##### Exceptions
 
@@ -1068,13 +1068,13 @@ Initializes an instance. The tag must be a [String](Tag.md#F-NationalInstruments
 ##### Summary
 
 Initializes an instance. Tag reads will fail if `path` does
-not identify an existing [String](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag.
+not identify an existing [String](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose value will be read. |
 
 ##### Exceptions
@@ -1093,22 +1093,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to write a [String](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag's value
-using an [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
+Wraps the ability to write a [String](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag's value
+using an [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-StringTagValueWriter-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagWriter,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(writer,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [String](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag.
+Initializes an instance. The tag must be a [String](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
 
 ##### Exceptions
 
@@ -1123,13 +1123,13 @@ Initializes an instance. The tag must be a [String](Tag.md#F-NationalInstruments
 ##### Summary
 
 Initializes an instance. Tag writes will fail if `path`
-does not identify an existing [String](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag.
+does not identify an existing [String](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-String 'NationalInstruments.SystemLink.Clients.Tag.DataType.String') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag to associate with the value. |
 
 ##### Exceptions
@@ -1149,7 +1149,7 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 ##### Summary
 
 Represents the aggregate values common to all tags that have
-[CollectAggregates](Tag.md#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true. Some
+[CollectAggregates](Tag#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true. Some
 tag data types have additional aggregates.
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-TagAggregates-#ctor-System-Int32-'></a>
@@ -1182,7 +1182,7 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 ##### Summary
 
 Represents the ability to read a single tag's value using
-an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader'). This is an abstract class. Instantiate a
+an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader'). This is an abstract class. Instantiate a
 value reader specific to the data type of the tag to read, such as
 [BoolTagValueReader](#T-NationalInstruments-SystemLink-Clients-Tag-Values-BoolTagValueReader 'NationalInstruments.SystemLink.Clients.Tag.Values.BoolTagValueReader').
 
@@ -1197,9 +1197,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose values will be read. |
-| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose values will be read. |
+| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
 
 ##### Exceptions
 
@@ -1207,7 +1207,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tag` is not a tag of the required type with a valid path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `reader` or `tag` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-TagValueReader-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### #ctor(reader,path,dataType) `constructor`
@@ -1220,9 +1220,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose values will be read. |
-| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
+| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
 
 ##### Exceptions
 
@@ -1230,7 +1230,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is not a valid tag path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `reader` or `path` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='P-NationalInstruments-SystemLink-Clients-Tag-Values-TagValueReader-DataType'></a>
 ### DataType `property`
@@ -1251,7 +1251,7 @@ Gets the path of the tag associated with the value.
 
 ##### Summary
 
-Gets the underlying [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') for reading values.
+Gets the underlying [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') for reading values.
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueReaderGeneric`2'></a>
 ## TagValueReaderGeneric\`2 `type`
@@ -1263,7 +1263,7 @@ NationalInstruments.SystemLink.Clients.Tag.Core
 ##### Summary
 
 Represents the ability to read the value of a generic type of tag
-using a [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader'). This is an abstract class. Instantiate
+using a [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader'). This is an abstract class. Instantiate
 a value reader specific to the data type of the tag to write, such as
 [BoolTagValueReader](#T-NationalInstruments-SystemLink-Clients-Tag-Values-BoolTagValueReader 'NationalInstruments.SystemLink.Clients.Tag.Values.BoolTagValueReader').
 
@@ -1278,9 +1278,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose values will be read. |
-| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose values will be read. |
+| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
 
 ##### Exceptions
 
@@ -1288,7 +1288,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tag` is not a tag of the required type with a valid path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `reader` or `tag` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueReaderGeneric`2-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### #ctor(reader,path,dataType) `constructor`
@@ -1301,9 +1301,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose values will be read. |
-| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
+| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
 
 ##### Exceptions
 
@@ -1311,7 +1311,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is not a valid tag path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `reader` or `path` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueReaderGeneric`2-DeserializeValue-NationalInstruments-SystemLink-Clients-Tag-Core-SerializedTagWithAggregates,`1@-'></a>
 ### DeserializeValue(serializedValue,aggregates) `method`
@@ -1446,7 +1446,7 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 ##### Summary
 
 Represents the ability to write a single tag's value using
-an [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter'). This is an abstract class. Instantiate a
+an [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter'). This is an abstract class. Instantiate a
 value writer specific to the data type of the tag to write, such as
 [BoolTagValueWriter](#T-NationalInstruments-SystemLink-Clients-Tag-Values-BoolTagValueWriter 'NationalInstruments.SystemLink.Clients.Tag.Values.BoolTagValueWriter').
 
@@ -1461,9 +1461,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the written values. |
-| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the written values. |
+| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
 
 ##### Exceptions
 
@@ -1471,7 +1471,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tag` is not a tag of the required type with a valid path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `writer` or `tag` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-TagValueWriter-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagWriter,System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### #ctor(writer,path,dataType) `constructor`
@@ -1484,9 +1484,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The tag path to associate with the written values. |
-| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
+| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
 
 ##### Exceptions
 
@@ -1494,7 +1494,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is not a valid tag path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `writer` or `path` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='P-NationalInstruments-SystemLink-Clients-Tag-Values-TagValueWriter-DataType'></a>
 ### DataType `property`
@@ -1618,7 +1618,7 @@ NationalInstruments.SystemLink.Clients.Tag.Core
 ##### Summary
 
 Represents the ability to write the value of a generic type of tag
-using an [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter'). This is an abstract class. Instantiate
+using an [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter'). This is an abstract class. Instantiate
 a value writer specific to the data type of the tag to write, such as
 [BoolTagValueWriter](#T-NationalInstruments-SystemLink-Clients-Tag-Values-BoolTagValueWriter 'NationalInstruments.SystemLink.Clients.Tag.Values.BoolTagValueWriter').
 
@@ -1633,9 +1633,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the written values. |
-| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the written values. |
+| requiredType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The required data type of `tag`. |
 
 ##### Exceptions
 
@@ -1643,7 +1643,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tag` is not a tag of the required type with a valid path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `writer` or `tag` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `requiredType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueWriterGeneric`1-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagWriter,System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### #ctor(writer,path,dataType) `constructor`
@@ -1656,9 +1656,9 @@ Initializes an instance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The tag path to associate with the written values. |
-| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
+| dataType | [NationalInstruments.SystemLink.Clients.Tag.DataType](Tag#T-NationalInstruments-SystemLink-Clients-Tag-DataType 'NationalInstruments.SystemLink.Clients.Tag.DataType') | The expected data type of the tag referenced by `path`. |
 
 ##### Exceptions
 
@@ -1666,7 +1666,7 @@ Initializes an instance.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is not a valid tag path. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `writer` or `path` is null. |
-| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
+| [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `dataType` is [Unknown](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-Unknown 'NationalInstruments.SystemLink.Clients.Tag.DataType.Unknown'). |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueWriterGeneric`1-SerializeValue-`0-'></a>
 ### SerializeValue(value) `method`
@@ -1788,8 +1788,8 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Represents the aggregate values for [UInt64](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64')
-tags that have [CollectAggregates](Tag.md#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true.
+Represents the aggregate values for [UInt64](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64')
+tags that have [CollectAggregates](Tag#P-NationalInstruments-SystemLink-Clients-Tag-TagData-CollectAggregates 'NationalInstruments.SystemLink.Clients.Tag.TagData.CollectAggregates') set to true.
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-UInt64TagAggregates-#ctor-System-Int32,System-UInt64,System-UInt64,System-Double-'></a>
 ### #ctor(count,min,max,mean) `constructor`
@@ -1830,22 +1830,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to read a [UInt64](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag's current and
-aggregate values using an [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
+Wraps the ability to read a [UInt64](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag's current and
+aggregate values using an [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-UInt64TagValueReader-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagReader,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(reader,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [UInt64](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag.
+Initializes an instance. The tag must be a [UInt64](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag whose value will be read. |
 
 ##### Exceptions
 
@@ -1860,13 +1860,13 @@ Initializes an instance. The tag must be a [UInt64](Tag.md#F-NationalInstruments
 ##### Summary
 
 Initializes an instance. Tag reads will fail if `path` does
-not identify an existing [UInt64](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag.
+not identify an existing [UInt64](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
+| reader | [NationalInstruments.SystemLink.Clients.Tag.ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') | The [ITagReader](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagReader 'NationalInstruments.SystemLink.Clients.Tag.ITagReader') to use when reading values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag whose value will be read. |
 
 ##### Exceptions
@@ -1885,22 +1885,22 @@ NationalInstruments.SystemLink.Clients.Tag.Values
 
 ##### Summary
 
-Wraps the ability to write a [UInt64](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag's value
-using an [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
+Wraps the ability to write a [UInt64](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag's value
+using an [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter').
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-UInt64TagValueWriter-#ctor-NationalInstruments-SystemLink-Clients-Tag-ITagWriter,NationalInstruments-SystemLink-Clients-Tag-TagData-'></a>
 ### #ctor(writer,tag) `constructor`
 
 ##### Summary
 
-Initializes an instance. The tag must be a [UInt64](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag.
+Initializes an instance. The tag must be a [UInt64](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
-| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| tag | [NationalInstruments.SystemLink.Clients.Tag.TagData](Tag#T-NationalInstruments-SystemLink-Clients-Tag-TagData 'NationalInstruments.SystemLink.Clients.Tag.TagData') | The tag to associate with the value. |
 
 ##### Exceptions
 
@@ -1915,13 +1915,13 @@ Initializes an instance. The tag must be a [UInt64](Tag.md#F-NationalInstruments
 ##### Summary
 
 Initializes an instance. Tag writes will fail if `path`
-does not identify an existing [UInt64](Tag.md#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag.
+does not identify an existing [UInt64](Tag#F-NationalInstruments-SystemLink-Clients-Tag-DataType-UInt64 'NationalInstruments.SystemLink.Clients.Tag.DataType.UInt64') tag.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag.md#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
+| writer | [NationalInstruments.SystemLink.Clients.Tag.ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') | The [ITagWriter](Tag#T-NationalInstruments-SystemLink-Clients-Tag-ITagWriter 'NationalInstruments.SystemLink.Clients.Tag.ITagWriter') to use when writing values. |
 | path | [System.String](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.String 'System.String') | The path of the tag to associate with the value. |
 
 ##### Exceptions
