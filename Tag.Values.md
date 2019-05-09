@@ -1,5 +1,5 @@
 <a name='assembly'></a>
-# NationalInstruments.SystemLink.Clients.Tag
+# NationalInstruments.SystemLink.Clients.Tag.Values
 
 ## Contents
 
@@ -1335,7 +1335,7 @@ The deserialized value of the tag.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if `serializedValue` contains invalid data. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if `serializedValue` contains invalid data. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueReaderGeneric`2-Read'></a>
 ### Read() `method`
@@ -1357,7 +1357,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueReaderGeneric`2-Read-System-DateTimeOffset@-'></a>
 ### Read(timestamp) `method`
@@ -1382,7 +1382,7 @@ or [MinValue](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueReaderGeneric`2-Read-`1@-'></a>
 ### Read(aggregates) `method`
@@ -1407,7 +1407,7 @@ if the tag exists but does not have a value. |
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueReaderGeneric`2-Read-System-DateTimeOffset@,`1@-'></a>
 ### Read(timestamp,aggregates) `method`
@@ -1434,7 +1434,7 @@ if the tag exists but does not have a value. |
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-Values-TagValueWriter'></a>
 ## TagValueWriter `type`
@@ -1529,7 +1529,7 @@ Writes a value for the tag using an automatic timestamp.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `serializedValue` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-TagValueWriter-Write-System-String,System-DateTimeOffset-'></a>
 ### Write(serializedValue,timestamp) `method`
@@ -1553,7 +1553,7 @@ or forwarding values that already have timestamps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `serializedValue` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-TagValueWriter-WriteAsync-System-String-'></a>
 ### WriteAsync(serializedValue) `method`
@@ -1578,7 +1578,7 @@ A task representing the asynchronous operation.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `serializedValue` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Values-TagValueWriter-WriteAsync-System-String,System-DateTimeOffset-'></a>
 ### WriteAsync(serializedValue,timestamp) `method`
@@ -1606,7 +1606,7 @@ A task representing the asynchronous operation.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `serializedValue` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueWriterGeneric`1'></a>
 ## TagValueWriterGeneric\`1 `type`
@@ -1703,7 +1703,7 @@ Writes a value for the tag using an automatic timestamp.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueWriterGeneric`1-Write-`0,System-DateTimeOffset-'></a>
 ### Write(value,timestamp) `method`
@@ -1726,7 +1726,7 @@ measurements or forwarding values that already have timestamps.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueWriterGeneric`1-WriteAsync-`0-'></a>
 ### WriteAsync(value) `method`
@@ -1750,7 +1750,7 @@ A task representing the asynchronous operation.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-Core-TagValueWriterGeneric`1-WriteAsync-`0,System-DateTimeOffset-'></a>
 ### WriteAsync(value,timestamp) `method`
@@ -1777,7 +1777,7 @@ A task representing the asynchronous operation.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the underlying writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-Values-UInt64TagAggregates'></a>
 ## UInt64TagAggregates `type`

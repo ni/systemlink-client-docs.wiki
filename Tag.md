@@ -306,7 +306,7 @@ This method has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-IAsyncTagQueryResultCollection-ResetAsync'></a>
 ### ResetAsync() `method`
@@ -329,7 +329,7 @@ This method has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-IBufferedTagWriter'></a>
 ## IBufferedTagWriter `type`
@@ -380,7 +380,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-IBufferedTagWriter-SendBufferedWritesAsync'></a>
 ### SendBufferedWritesAsync() `method`
@@ -404,7 +404,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-ITagManager'></a>
 ## ITagManager `type`
@@ -549,7 +549,7 @@ Deletes one or more tags from the server.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tags` contains null tags or ones with invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Delete-System-Collections-Generic-IEnumerable{System-String}-'></a>
 ### Delete(paths) `method`
@@ -571,7 +571,7 @@ Deletes one or more tags from the server by path.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains any invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-DeleteAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagData}-'></a>
 ### DeleteAsync(tags) `method`
@@ -597,7 +597,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tags` contains null tags or ones with invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-DeleteAsync-System-Collections-Generic-IEnumerable{System-String}-'></a>
 ### DeleteAsync(paths) `method`
@@ -623,7 +623,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains any invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Open-System-String[]-'></a>
 ### Open(paths) `method`
@@ -652,7 +652,7 @@ include glob-style wildcards. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains duplicate paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Open-System-String-'></a>
 ### Open(path) `method`
@@ -679,7 +679,7 @@ Information about the tag.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is empty. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Open-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### Open(path,type) `method`
@@ -709,7 +709,7 @@ Information about the tag.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `type` is invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Open-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType,System-Boolean-'></a>
 ### Open(path,type,create) `method`
@@ -741,7 +741,7 @@ Information about the tag.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `type` is invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-OpenAsync-System-String[]-'></a>
 ### OpenAsync(paths) `method`
@@ -771,7 +771,7 @@ include glob-style wildcards. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains duplicate paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-OpenAsync-System-String-'></a>
 ### OpenAsync(path) `method`
@@ -798,7 +798,7 @@ A task representing the asynchronous operation. On success, contains information
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is empty. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-OpenAsync-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### OpenAsync(path,type) `method`
@@ -828,7 +828,7 @@ A task representing the asynchronous operation. On success, contains information
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `type` is invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-OpenAsync-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType,System-Boolean-'></a>
 ### OpenAsync(path,type,create) `method`
@@ -860,7 +860,7 @@ A task representing the asynchronous operation. On success, contains information
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `type` is invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Query-System-Int32,System-Int32-'></a>
 ### Query(skip,take) `method`
@@ -889,7 +889,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `skip` is negative. |
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `take` is negative. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Query-System-Collections-Generic-IEnumerable{System-String}-'></a>
 ### Query(paths) `method`
@@ -917,7 +917,7 @@ additional pages.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` is empty or contains any invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Query-System-Collections-Generic-IEnumerable{System-String},System-Int32,System-Int32-'></a>
 ### Query(paths,skip,take) `method`
@@ -949,7 +949,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `take` is negative. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Query-System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IReadOnlyDictionary{System-String,System-String}-'></a>
 ### Query(paths,keywords,properties) `method`
@@ -978,7 +978,7 @@ additional pages.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains any invalid paths. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Query-System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IReadOnlyDictionary{System-String,System-String},System-Int32,System-Int32-'></a>
 ### Query(paths,keywords,properties,skip,take) `method`
@@ -1012,7 +1012,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `take` is negative. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-QueryAsync-System-Int32,System-Int32-'></a>
 ### QueryAsync(skip,take) `method`
@@ -1042,7 +1042,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `skip` is negative. |
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `take` is negative. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-QueryAsync-System-Collections-Generic-IEnumerable{System-String}-'></a>
 ### QueryAsync(paths) `method`
@@ -1071,7 +1071,7 @@ additional pages.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` is empty or contains any invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-QueryAsync-System-Collections-Generic-IEnumerable{System-String},System-Int32,System-Int32-'></a>
 ### QueryAsync(paths,skip,take) `method`
@@ -1104,7 +1104,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `take` is negative. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-QueryAsync-System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IReadOnlyDictionary{System-String,System-String}-'></a>
 ### QueryAsync(paths,keywords,properties) `method`
@@ -1134,7 +1134,7 @@ additional pages.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains any invalid paths. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-QueryAsync-System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IReadOnlyDictionary{System-String,System-String},System-Int32,System-Int32-'></a>
 ### QueryAsync(paths,keywords,properties,skip,take) `method`
@@ -1168,7 +1168,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `skip` is negative. |
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `take` is negative. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Refresh-NationalInstruments-SystemLink-Clients-Tag-TagData[]-'></a>
 ### Refresh(tags) `method`
@@ -1193,7 +1193,7 @@ initialized. Tags that don't exist on the server will have their
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if any `tags` are null or have invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-RefreshAsync-NationalInstruments-SystemLink-Clients-Tag-TagData[]-'></a>
 ### RefreshAsync(tags) `method`
@@ -1222,7 +1222,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if any `tags` are null or have invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Update-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagData}-'></a>
 ### Update(tags) `method`
@@ -1246,7 +1246,7 @@ fails if any of the tags already exist as a different data type.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tags` is empty or contains any invalid tags. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-Update-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagDataUpdate}-'></a>
 ### Update(updates) `method`
@@ -1272,7 +1272,7 @@ as a different data type.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `updates` is empty or contains any invalid tags. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `updates` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-UpdateAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagData}-'></a>
 ### UpdateAsync(tags) `method`
@@ -1300,7 +1300,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tags` is empty or contains any invalid tags. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagManager-UpdateAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagDataUpdate}-'></a>
 ### UpdateAsync(updates) `method`
@@ -1330,7 +1330,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `updates` is empty or contains any invalid tags. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `updates` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-ITagQueryResultCollection'></a>
 ## ITagQueryResultCollection `type`
@@ -1397,7 +1397,7 @@ tag is set to [CollectAggregates](#P-NationalInstruments-SystemLink-Clients-Tag-
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is empty or invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagReader-ReadAsync-System-String,System-Boolean,System-Boolean-'></a>
 ### ReadAsync(path,includeTimestamp,includeAggregates) `method`
@@ -1429,7 +1429,7 @@ tag is set to [CollectAggregates](#P-NationalInstruments-SystemLink-Clients-Tag-
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is empty or invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-ITagSelection'></a>
 ## ITagSelection `type`
@@ -1584,7 +1584,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-CreateSubscription-System-TimeSpan-'></a>
 ### CreateSubscription(updateInterval) `method`
@@ -1614,7 +1614,7 @@ in use, this may involve polling the server or have a minimum value. |
 | ---- | ----------- |
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `updateInterval` is negative. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-CreateSubscriptionAsync'></a>
 ### CreateSubscriptionAsync() `method`
@@ -1639,7 +1639,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-CreateSubscriptionAsync-System-TimeSpan-'></a>
 ### CreateSubscriptionAsync(updateInterval) `method`
@@ -1669,7 +1669,7 @@ in use, this may involve polling the server or have a minimum value. |
 | ---- | ----------- |
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `updateInterval` is negative. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-DeleteTagsFromServer'></a>
 ### DeleteTagsFromServer() `method`
@@ -1690,7 +1690,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-DeleteTagsFromServerAsync'></a>
 ### DeleteTagsFromServerAsync() `method`
@@ -1715,7 +1715,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-OpenTags-System-String[]-'></a>
 ### OpenTags(paths) `method`
@@ -1761,7 +1761,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-RefreshAsync'></a>
 ### RefreshAsync() `method`
@@ -1786,7 +1786,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-RefreshMetadata'></a>
 ### RefreshMetadata() `method`
@@ -1807,7 +1807,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-RefreshMetadataAsync'></a>
 ### RefreshMetadataAsync() `method`
@@ -1832,7 +1832,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-RefreshValues'></a>
 ### RefreshValues() `method`
@@ -1854,7 +1854,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-RefreshValuesAsync'></a>
 ### RefreshValuesAsync() `method`
@@ -1881,7 +1881,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-RemoveTags-NationalInstruments-SystemLink-Clients-Tag-TagData[]-'></a>
 ### RemoveTags(tags) `method`
@@ -1957,7 +1957,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagSelection-ResetAggregatesAsync'></a>
 ### ResetAggregatesAsync() `method`
@@ -1982,7 +1982,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the selection has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-ITagSubscription'></a>
 ## ITagSubscription `type`
@@ -2065,7 +2065,7 @@ or null to have the server specify the timestamp. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` or `value` is null. |
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `type` is invalid. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-ITagWriter-WriteAsync-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType,System-String,System-Nullable{System-DateTimeOffset}-'></a>
 ### WriteAsync(path,type,value,timestamp) `method`
@@ -2098,7 +2098,7 @@ or null to have the server specify the timestamp. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` or `value` is null. |
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `type` is invalid. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the writer has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-RetentionType'></a>
 ## RetentionType `type`
@@ -2747,7 +2747,7 @@ This constructor has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the current system cannot communicate with a SystemLink Server,
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the current system cannot communicate with a SystemLink Server,
 or if the configuration provided by SystemLink Client cannot be found. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-#ctor-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration-'></a>
@@ -2762,7 +2762,7 @@ specified in `configuration`.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration 'NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration') | Defines the web server to connect to and
+| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](Core#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration) | Defines the web server to connect to and
 information about how to connect. |
 
 ##### Exceptions
@@ -2901,7 +2901,7 @@ Deletes one or more tags from the server.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tags` contains null tags or ones with invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Delete-System-Collections-Generic-IEnumerable{System-String}-'></a>
 ### Delete(paths) `method`
@@ -2923,7 +2923,7 @@ Deletes one or more tags from the server by path.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains any invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-DeleteAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagData}-'></a>
 ### DeleteAsync(tags) `method`
@@ -2949,7 +2949,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tags` contains null tags or ones with invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-DeleteAsync-System-Collections-Generic-IEnumerable{System-String}-'></a>
 ### DeleteAsync(paths) `method`
@@ -2975,7 +2975,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains any invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Dispose'></a>
 ### Dispose() `method`
@@ -3015,7 +3015,7 @@ include glob-style wildcards. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains duplicate paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Open-System-String-'></a>
 ### Open(path) `method`
@@ -3042,7 +3042,7 @@ Information about the tag.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is empty. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Open-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### Open(path,type) `method`
@@ -3072,7 +3072,7 @@ Information about the tag.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `type` is invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Open-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType,System-Boolean-'></a>
 ### Open(path,type,create) `method`
@@ -3104,7 +3104,7 @@ Information about the tag.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `type` is invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-OpenAsync-System-String[]-'></a>
 ### OpenAsync(paths) `method`
@@ -3134,7 +3134,7 @@ include glob-style wildcards. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains duplicate paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-OpenAsync-System-String-'></a>
 ### OpenAsync(path) `method`
@@ -3161,7 +3161,7 @@ A task representing the asynchronous operation. On success, contains information
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `path` is empty. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-OpenAsync-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType-'></a>
 ### OpenAsync(path,type) `method`
@@ -3191,7 +3191,7 @@ A task representing the asynchronous operation. On success, contains information
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `type` is invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-OpenAsync-System-String,NationalInstruments-SystemLink-Clients-Tag-DataType,System-Boolean-'></a>
 ### OpenAsync(path,type,create) `method`
@@ -3223,7 +3223,7 @@ A task representing the asynchronous operation. On success, contains information
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `type` is invalid. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `path` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Query-System-Int32,System-Int32-'></a>
 ### Query(skip,take) `method`
@@ -3252,7 +3252,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `skip` is negative. |
 | [System.ArgumentOutOfRangeException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException') | if `take` is negative. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Query-System-Collections-Generic-IEnumerable{System-String}-'></a>
 ### Query(paths) `method`
@@ -3280,7 +3280,7 @@ additional pages.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` is empty or contains any invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Query-System-Collections-Generic-IEnumerable{System-String},System-Int32,System-Int32-'></a>
 ### Query(paths,skip,take) `method`
@@ -3312,7 +3312,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `take` is negative. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Query-System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IReadOnlyDictionary{System-String,System-String}-'></a>
 ### Query(paths,keywords,properties) `method`
@@ -3341,7 +3341,7 @@ additional pages.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains any invalid paths. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Query-System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IReadOnlyDictionary{System-String,System-String},System-Int32,System-Int32-'></a>
 ### Query(paths,keywords,properties,skip,take) `method`
@@ -3374,7 +3374,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `skip` is negative. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `take` is negative. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-QueryAsync-System-Int32,System-Int32-'></a>
 ### QueryAsync(skip,take) `method`
@@ -3404,7 +3404,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `skip` is negative. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `take` is negative. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-QueryAsync-System-Collections-Generic-IEnumerable{System-String}-'></a>
 ### QueryAsync(paths) `method`
@@ -3433,7 +3433,7 @@ additional pages.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` is empty or contains any invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-QueryAsync-System-Collections-Generic-IEnumerable{System-String},System-Int32,System-Int32-'></a>
 ### QueryAsync(paths,skip,take) `method`
@@ -3466,7 +3466,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `take` is negative. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-QueryAsync-System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IReadOnlyDictionary{System-String,System-String}-'></a>
 ### QueryAsync(paths,keywords,properties) `method`
@@ -3496,7 +3496,7 @@ additional pages.
 | ---- | ----------- |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `paths` contains any invalid paths. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-QueryAsync-System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IEnumerable{System-String},System-Collections-Generic-IReadOnlyDictionary{System-String,System-String},System-Int32,System-Int32-'></a>
 ### QueryAsync(paths,keywords,properties,skip,take) `method`
@@ -3531,7 +3531,7 @@ additional pages according to the `take` parameter.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `take` is negative. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `paths` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Refresh-NationalInstruments-SystemLink-Clients-Tag-TagData[]-'></a>
 ### Refresh(tags) `method`
@@ -3556,7 +3556,7 @@ initialized. Tags that don't exist on the server will have their
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if any `tags` are null or have invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-RefreshAsync-NationalInstruments-SystemLink-Clients-Tag-TagData[]-'></a>
 ### RefreshAsync(tags) `method`
@@ -3585,7 +3585,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if any `tags` are null or have invalid paths. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Update-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagData}-'></a>
 ### Update(tags) `method`
@@ -3609,7 +3609,7 @@ fails if any of the tags already exist as a different data type.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tags` is empty or contains any invalid tags. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-Update-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagDataUpdate}-'></a>
 ### Update(updates) `method`
@@ -3635,7 +3635,7 @@ as a different data type.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `updates` is empty or contains any invalid tags. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `updates` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-UpdateAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagData}-'></a>
 ### UpdateAsync(tags) `method`
@@ -3663,7 +3663,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `tags` is empty or contains any invalid tags. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `tags` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Tag-TagManager-UpdateAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-Tag-TagDataUpdate}-'></a>
 ### UpdateAsync(updates) `method`
@@ -3693,7 +3693,7 @@ A task representing the asynchronous operation.
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `updates` is empty or contains any invalid tags. |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `updates` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the reader has been disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Tag-TagPathUtilities'></a>
 ## TagPathUtilities `type`

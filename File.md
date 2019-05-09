@@ -51,7 +51,7 @@ This constructor has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the current system cannot communicate with a SystemLink Server,
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the current system cannot communicate with a SystemLink Server,
 or if the configuration provided by SystemLink Client cannot be found. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-FileUploader-#ctor-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration-'></a>
@@ -65,7 +65,7 @@ Initializes a new file uploader which will communicate over HTTP using the confi
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration 'NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration') | Specifies the web server, authentication, and metadata to use for communication. |
+| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](Core#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration) | Specifies the web server, authentication, and metadata to use for communication. |
 
 ##### Exceptions
 
@@ -102,7 +102,7 @@ The ID of the uploaded file.
 | [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | if the file at `path` cannot be found. |
 | [System.NotSupportedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotSupportedException 'System.NotSupportedException') | if `path` does not support the read operation. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if `path` cannot be accessed for any reason. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-FileUploader-UploadFile-System-String,System-Collections-Generic-IDictionary{System-String,System-String}-'></a>
 ### UploadFile(path,properties) `method`
@@ -134,7 +134,7 @@ The ID of the uploaded file.
 | [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | if the file at `path` cannot be found. |
 | [System.NotSupportedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotSupportedException 'System.NotSupportedException') | if `path` does not support the read operation. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if `path` cannot be accessed for any reason. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-FileUploader-UploadFile-System-IO-Stream,System-String-'></a>
 ### UploadFile(stream,name) `method`
@@ -160,7 +160,7 @@ The ID of the uploaded file.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `stream` or `name` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `stream` does not support the read operation. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if an error occurrs when reading `stream`. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-FileUploader-UploadFile-System-IO-Stream,System-String,System-Collections-Generic-IDictionary{System-String,System-String}-'></a>
@@ -188,7 +188,7 @@ The ID of the uploaded file.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `stream` or `name` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `stream` does not support the read operation. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if an error occurrs when reading `stream`. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-FileUploader-UploadFileAsync-System-String-'></a>
@@ -220,7 +220,7 @@ The ID of the uploaded file.
 | [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | if the file at `path` cannot be found. |
 | [System.NotSupportedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotSupportedException 'System.NotSupportedException') | if `path` does not support the read operation. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if `path` cannot be accessed for any reason. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-FileUploader-UploadFileAsync-System-String,System-Collections-Generic-IDictionary{System-String,System-String}-'></a>
 ### UploadFileAsync(path,properties) `method`
@@ -252,7 +252,7 @@ The ID of the uploaded file.
 | [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | if the file at `path` cannot be found. |
 | [System.NotSupportedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotSupportedException 'System.NotSupportedException') | if `path` does not support the read operation. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if `path` cannot be accessed for any reason. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-FileUploader-UploadFileAsync-System-IO-Stream,System-String-'></a>
 ### UploadFileAsync(stream,name) `method`
@@ -278,7 +278,7 @@ The ID of the uploaded file.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `stream` or `name` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `stream` does not support the read operation. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if an error occurrs when reading `stream`. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-FileUploader-UploadFileAsync-System-IO-Stream,System-String,System-Collections-Generic-IDictionary{System-String,System-String}-'></a>
@@ -306,7 +306,7 @@ The ID of the uploaded file.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `stream` or `name` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `stream` does not support the read operation. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if an error occurrs when reading `stream`. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-File-IFileUploader'></a>
@@ -349,7 +349,7 @@ The ID of the uploaded file.
 | [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | if the file at `path` cannot be found. |
 | [System.NotSupportedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotSupportedException 'System.NotSupportedException') | if `path` does not support the read operation. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if `path` cannot be accessed for any reason. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-IFileUploader-UploadFile-System-String,System-Collections-Generic-IDictionary{System-String,System-String}-'></a>
 ### UploadFile(path,properties) `method`
@@ -381,7 +381,7 @@ The ID of the uploaded file.
 | [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | if the file at `path` cannot be found. |
 | [System.NotSupportedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotSupportedException 'System.NotSupportedException') | if `path` does not support the read operation. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if `path` cannot be accessed for any reason. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-IFileUploader-UploadFile-System-IO-Stream,System-String-'></a>
 ### UploadFile(stream,name) `method`
@@ -407,7 +407,7 @@ The ID of the uploaded file.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `stream` or `name` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `stream` does not support the read operation. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if an error occurrs when reading `stream`. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-IFileUploader-UploadFile-System-IO-Stream,System-String,System-Collections-Generic-IDictionary{System-String,System-String}-'></a>
@@ -435,7 +435,7 @@ The ID of the uploaded file.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `stream` or `name` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `stream` does not support the read operation. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if an error occurrs when reading `stream`. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-IFileUploader-UploadFileAsync-System-String-'></a>
@@ -467,7 +467,7 @@ The ID of the uploaded file.
 | [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | if the file at `path` cannot be found. |
 | [System.NotSupportedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotSupportedException 'System.NotSupportedException') | if `path` does not support the read operation. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if `path` cannot be accessed for any reason. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-IFileUploader-UploadFileAsync-System-String,System-Collections-Generic-IDictionary{System-String,System-String}-'></a>
 ### UploadFileAsync(path,properties) `method`
@@ -499,7 +499,7 @@ The ID of the uploaded file.
 | [System.IO.FileNotFoundException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.FileNotFoundException 'System.IO.FileNotFoundException') | if the file at `path` cannot be found. |
 | [System.NotSupportedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.NotSupportedException 'System.NotSupportedException') | if `path` does not support the read operation. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if `path` cannot be accessed for any reason. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-IFileUploader-UploadFileAsync-System-IO-Stream,System-String-'></a>
 ### UploadFileAsync(stream,name) `method`
@@ -525,7 +525,7 @@ The ID of the uploaded file.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `stream` or `name` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `stream` does not support the read operation. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if an error occurrs when reading `stream`. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-File-IFileUploader-UploadFileAsync-System-IO-Stream,System-String,System-Collections-Generic-IDictionary{System-String,System-String}-'></a>
@@ -553,5 +553,5 @@ The ID of the uploaded file.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `stream` or `name` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `stream` does not support the read operation. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the File service API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the File service API call fails. |
 | [System.IO.IOException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.IO.IOException 'System.IO.IOException') | if an error occurrs when reading `stream`. |

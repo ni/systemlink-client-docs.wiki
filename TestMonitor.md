@@ -139,7 +139,7 @@ The created test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-CreateResultAsync-NationalInstruments-SystemLink-Clients-TestMonitor-ResultData-'></a>
 ### CreateResultAsync(resultData) `method`
@@ -163,7 +163,7 @@ The created test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-CreateStep-NationalInstruments-SystemLink-Clients-TestMonitor-StepData-'></a>
 ### CreateStep(data) `method`
@@ -188,7 +188,7 @@ The created test step.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` does not have a Result ID. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-CreateStepAsync-NationalInstruments-SystemLink-Clients-TestMonitor-StepData-'></a>
 ### CreateStepAsync(data) `method`
@@ -213,7 +213,7 @@ The created test step.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` does not have a Result ID. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-CreateSteps-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-TestMonitor-StepData}-'></a>
 ### CreateSteps(data) `method`
@@ -238,7 +238,7 @@ The created test steps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` contains a null element, or contains an element without a result ID. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-CreateStepsAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-TestMonitor-StepData}-'></a>
 ### CreateStepsAsync(data) `method`
@@ -263,7 +263,7 @@ The created test steps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` contains a null element, or contains an element without a result ID. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-UpdateResult-System-Guid,NationalInstruments-SystemLink-Clients-TestMonitor-ResultData-'></a>
 ### UpdateResult(resultId,resultData) `method`
@@ -288,7 +288,7 @@ The updated test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-UpdateResult-System-Guid,NationalInstruments-SystemLink-Clients-TestMonitor-ResultData,System-Boolean-'></a>
 ### UpdateResult(resultId,resultData,replace) `method`
@@ -314,7 +314,7 @@ The updated test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-UpdateResultAsync-System-Guid,NationalInstruments-SystemLink-Clients-TestMonitor-ResultData-'></a>
 ### UpdateResultAsync(resultId,resultData) `method`
@@ -339,7 +339,7 @@ The updated test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestDataManager-UpdateResultAsync-System-Guid,NationalInstruments-SystemLink-Clients-TestMonitor-ResultData,System-Boolean-'></a>
 ### UpdateResultAsync(resultId,resultData,replace) `method`
@@ -365,7 +365,7 @@ The updated test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult'></a>
 ## ITestResult `type`
@@ -428,7 +428,7 @@ The created test step.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-CreateStepAsync-NationalInstruments-SystemLink-Clients-TestMonitor-StepData-'></a>
 ### CreateStepAsync(data) `method`
@@ -452,7 +452,7 @@ The created test step.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-CreateSteps-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-TestMonitor-StepData}-'></a>
 ### CreateSteps(data) `method`
@@ -477,7 +477,7 @@ The created test steps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` contains a null element. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-CreateStepsAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-TestMonitor-StepData}-'></a>
 ### CreateStepsAsync(data) `method`
@@ -502,7 +502,7 @@ The created test steps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` contains a null element. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-DetermineStatusFromSteps'></a>
 ### DetermineStatusFromSteps() `method`
@@ -523,7 +523,7 @@ This method has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-DetermineStatusFromStepsAsync'></a>
 ### DetermineStatusFromStepsAsync() `method`
@@ -544,7 +544,7 @@ This method has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-Update-NationalInstruments-SystemLink-Clients-TestMonitor-ResultData-'></a>
 ### Update(data) `method`
@@ -564,7 +564,7 @@ Updates this test result with new data.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-Update-NationalInstruments-SystemLink-Clients-TestMonitor-ResultData,System-Boolean-'></a>
 ### Update(data,replace) `method`
@@ -585,7 +585,7 @@ Updates this test result with new data, and optionally replaces keywords and pro
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-UpdateAsync-NationalInstruments-SystemLink-Clients-TestMonitor-ResultData-'></a>
 ### UpdateAsync(data) `method`
@@ -605,7 +605,7 @@ Asynchronously updates this test result with new data.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestResult-UpdateAsync-NationalInstruments-SystemLink-Clients-TestMonitor-ResultData,System-Boolean-'></a>
 ### UpdateAsync(data,replace) `method`
@@ -626,7 +626,7 @@ Asynchronously updates this test result with new data, and optionally replaces k
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-TestMonitor-ITestStep'></a>
 ## ITestStep `type`
@@ -689,7 +689,7 @@ The created test step.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestStep-CreateStepAsync-NationalInstruments-SystemLink-Clients-TestMonitor-StepData-'></a>
 ### CreateStepAsync(data) `method`
@@ -713,7 +713,7 @@ The created test step.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestStep-CreateSteps-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-TestMonitor-StepData}-'></a>
 ### CreateSteps(data) `method`
@@ -738,7 +738,7 @@ The created test steps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` contains a null element. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestStep-CreateStepsAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-TestMonitor-StepData}-'></a>
 ### CreateStepsAsync(data) `method`
@@ -763,7 +763,7 @@ The created test steps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` contains a null element. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestStep-Update-NationalInstruments-SystemLink-Clients-TestMonitor-StepData-'></a>
 ### Update(data) `method`
@@ -783,7 +783,7 @@ Updates this test step with new data.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-ITestStep-UpdateAsync-NationalInstruments-SystemLink-Clients-TestMonitor-StepData-'></a>
 ### UpdateAsync(data) `method`
@@ -803,7 +803,7 @@ Asynchronously updates this test step with new data.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-TestMonitor-NamedValue'></a>
 ## NamedValue `type`
@@ -1272,7 +1272,7 @@ This constructor has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the current system cannot communicate with a SystemLink Server,
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the current system cannot communicate with a SystemLink Server,
 or if the configuration provided by SystemLink Client cannot be found. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-#ctor-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration-'></a>
@@ -1286,7 +1286,7 @@ Initializes a new test data manager which will communicate over HTTP using the c
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration 'NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration') | Specifies the web server, authentication, and metadata to use for communication. |
+| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](Core#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration) | Specifies the web server, authentication, and metadata to use for communication. |
 
 ##### Exceptions
 
@@ -1323,7 +1323,7 @@ The created test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if [ResultData](#T-NationalInstruments-SystemLink-Clients-TestMonitor-ResultData 'NationalInstruments.SystemLink.Clients.TestMonitor.ResultData') is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-CreateResultAsync-NationalInstruments-SystemLink-Clients-TestMonitor-ResultData-'></a>
 ### CreateResultAsync(resultData) `method`
@@ -1347,7 +1347,7 @@ The created test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if [ResultData](#T-NationalInstruments-SystemLink-Clients-TestMonitor-ResultData 'NationalInstruments.SystemLink.Clients.TestMonitor.ResultData') is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-CreateStep-NationalInstruments-SystemLink-Clients-TestMonitor-StepData-'></a>
 ### CreateStep(data) `method`
@@ -1372,7 +1372,7 @@ The created test step.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` does not have a Result ID. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-CreateStepAsync-NationalInstruments-SystemLink-Clients-TestMonitor-StepData-'></a>
 ### CreateStepAsync(data) `method`
@@ -1397,7 +1397,7 @@ The created test step.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` does not have a Result ID. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-CreateSteps-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-TestMonitor-StepData}-'></a>
 ### CreateSteps(data) `method`
@@ -1422,7 +1422,7 @@ The created test steps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` contains a null element, or contains an element without a result ID. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-CreateStepsAsync-System-Collections-Generic-IEnumerable{NationalInstruments-SystemLink-Clients-TestMonitor-StepData}-'></a>
 ### CreateStepsAsync(data) `method`
@@ -1447,7 +1447,7 @@ The created test steps.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `data` is null. |
 | [System.ArgumentException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentException 'System.ArgumentException') | if `data` contains a null element, or contains an element without a result ID. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-UpdateResult-System-Guid,NationalInstruments-SystemLink-Clients-TestMonitor-ResultData-'></a>
 ### UpdateResult(resultId,resultData) `method`
@@ -1472,7 +1472,7 @@ The updated test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-UpdateResult-System-Guid,NationalInstruments-SystemLink-Clients-TestMonitor-ResultData,System-Boolean-'></a>
 ### UpdateResult(resultId,resultData,replace) `method`
@@ -1498,7 +1498,7 @@ The updated test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-UpdateResultAsync-System-Guid,NationalInstruments-SystemLink-Clients-TestMonitor-ResultData-'></a>
 ### UpdateResultAsync(resultId,resultData) `method`
@@ -1523,7 +1523,7 @@ The updated test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-TestMonitor-TestDataManager-UpdateResultAsync-System-Guid,NationalInstruments-SystemLink-Clients-TestMonitor-ResultData,System-Boolean-'></a>
 ### UpdateResultAsync(resultId,resultData,replace) `method`
@@ -1549,4 +1549,4 @@ The updated test result.
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `resultData` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the Test Monitor API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the Test Monitor API call fails. |

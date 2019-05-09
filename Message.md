@@ -133,7 +133,7 @@ message published to the topic.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` or `message` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IMessageSession-PublishAsync-System-String,System-String-'></a>
 ### PublishAsync(topic,message) `method`
@@ -160,7 +160,7 @@ A task representing the asynchronous operation.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` or `message` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IMessageSession-Subscribe-System-String-'></a>
 ### Subscribe(topic) `method`
@@ -182,7 +182,7 @@ specified topic name.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IMessageSession-SubscribeAsync-System-String-'></a>
 ### SubscribeAsync(topic) `method`
@@ -208,7 +208,7 @@ A task representing the asynchronous operation.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IMessageSession-Unsubscribe-System-String-'></a>
 ### Unsubscribe(topic) `method`
@@ -229,7 +229,7 @@ Unsubscribes from a topic to stop receiving messages for that topic.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IMessageSession-UnsubscribeAsync-System-String-'></a>
 ### UnsubscribeAsync(topic) `method`
@@ -254,7 +254,7 @@ A task representing the asynchronous operation.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession'></a>
 ## IQueuedMessageSession `type`
@@ -283,7 +283,7 @@ available for storing messages.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='P-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-QueueSize'></a>
 ### QueueSize `property`
@@ -299,7 +299,7 @@ are consuming.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-Flush'></a>
 ### Flush() `method`
@@ -317,7 +317,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-FlushAsync'></a>
 ### FlushAsync() `method`
@@ -339,7 +339,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-GetMaxQueueSizeAsync'></a>
 ### GetMaxQueueSizeAsync() `method`
@@ -363,7 +363,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-GetQueueSizeAsync'></a>
 ### GetQueueSizeAsync() `method`
@@ -387,7 +387,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-Read'></a>
 ### Read() `method`
@@ -411,7 +411,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-Read-System-Int32-'></a>
 ### Read(timeoutMilliseconds) `method`
@@ -438,7 +438,7 @@ administrator allows. |
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-ReadAsync'></a>
 ### ReadAsync() `method`
@@ -463,7 +463,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-IQueuedMessageSession-ReadAsync-System-Int32-'></a>
 ### ReadAsync(timeoutMilliseconds) `method`
@@ -491,7 +491,7 @@ administrator allows. |
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Message-MessageReceivedEventArgs'></a>
 ## MessageReceivedEventArgs `type`
@@ -568,7 +568,7 @@ available for storing messages.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='P-NationalInstruments-SystemLink-Clients-Message-MessageSession-QueueSize'></a>
 ### QueueSize `property`
@@ -584,7 +584,7 @@ are consuming.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-Close'></a>
 ### Close() `method`
@@ -645,7 +645,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-FlushAsync'></a>
 ### FlushAsync() `method`
@@ -667,7 +667,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-GetMaxQueueSizeAsync'></a>
 ### GetMaxQueueSizeAsync() `method`
@@ -691,7 +691,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-GetQueueSizeAsync'></a>
 ### GetQueueSizeAsync() `method`
@@ -715,7 +715,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-Open'></a>
 ### Open() `method`
@@ -737,7 +737,7 @@ This method has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the current system cannot communicate with a SystemLink Server,
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the current system cannot communicate with a SystemLink Server,
 if the configuration provided by SystemLink Client cannot be found,
 or if the API call to open a session fails. |
 
@@ -757,7 +757,7 @@ The opened session.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration 'NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration') | Defines the web server to connect to and
+| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](Core#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration) | Defines the web server to connect to and
 information about how to connect. |
 
 ##### Exceptions
@@ -765,7 +765,7 @@ information about how to connect. |
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `configuration` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call to open a session fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call to open a session fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-OpenAsync'></a>
 ### OpenAsync() `method`
@@ -787,7 +787,7 @@ This method has no parameters.
 
 | Name | Description |
 | ---- | ----------- |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the current system cannot communicate with a SystemLink Server,
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the current system cannot communicate with a SystemLink Server,
 if the configuration provided by SystemLink Client cannot be found,
 or if the API call to open a session fails. |
 
@@ -808,7 +808,7 @@ completion, contains the opened session.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration 'NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration') | Defines the web server to connect to and
+| configuration | [NationalInstruments.SystemLink.Clients.Core.IHttpConfiguration](Core#T-NationalInstruments-SystemLink-Clients-Core-IHttpConfiguration) | Defines the web server to connect to and
 information about how to connect. |
 
 ##### Exceptions
@@ -816,7 +816,7 @@ information about how to connect. |
 | Name | Description |
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `configuration` is null. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call to open a session fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call to open a session fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-Publish-System-String,System-String-'></a>
 ### Publish(topic,message) `method`
@@ -839,7 +839,7 @@ message published to the topic.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` or `message` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-PublishAsync-System-String,System-String-'></a>
 ### PublishAsync(topic,message) `method`
@@ -866,7 +866,7 @@ A task representing the asynchronous operation.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` or `message` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-Read'></a>
 ### Read() `method`
@@ -890,7 +890,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-Read-System-Int32-'></a>
 ### Read(timeoutMilliseconds) `method`
@@ -917,7 +917,7 @@ administrator allows. |
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-ReadAsync'></a>
 ### ReadAsync() `method`
@@ -942,7 +942,7 @@ This method has no parameters.
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-ReadAsync-System-Int32-'></a>
 ### ReadAsync(timeoutMilliseconds) `method`
@@ -970,7 +970,7 @@ administrator allows. |
 | Name | Description |
 | ---- | ----------- |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-Subscribe-System-String-'></a>
 ### Subscribe(topic) `method`
@@ -992,7 +992,7 @@ specified topic name.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-SubscribeAsync-System-String-'></a>
 ### SubscribeAsync(topic) `method`
@@ -1018,7 +1018,7 @@ A task representing the asynchronous operation.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-Unsubscribe-System-String-'></a>
 ### Unsubscribe(topic) `method`
@@ -1039,7 +1039,7 @@ Unsubscribes from a topic to stop receiving messages for that topic.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='M-NationalInstruments-SystemLink-Clients-Message-MessageSession-UnsubscribeAsync-System-String-'></a>
 ### UnsubscribeAsync(topic) `method`
@@ -1064,7 +1064,7 @@ A task representing the asynchronous operation.
 | ---- | ----------- |
 | [System.ArgumentNullException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ArgumentNullException 'System.ArgumentNullException') | if `topic` is null. |
 | [System.ObjectDisposedException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.ObjectDisposedException 'System.ObjectDisposedException') | if the instance has been closed or disposed. |
-| [NationalInstruments.SystemLink.Clients.Core.ApiException](#T-NationalInstruments-SystemLink-Clients-Core-ApiException 'NationalInstruments.SystemLink.Clients.Core.ApiException') | if the API call fails. |
+| [NationalInstruments.SystemLink.Clients.Core.ApiException](Core#T-NationalInstruments-SystemLink-Clients-Core-ApiException) | if the API call fails. |
 
 <a name='T-NationalInstruments-SystemLink-Clients-Message-MessageWithTopic'></a>
 ## MessageWithTopic `type`
