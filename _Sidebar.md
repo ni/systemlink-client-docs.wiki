@@ -1,4 +1,5 @@
 - [Home](Home)
+- [AssetManagement](Asset-Management)
 - [Core/Configuration](Core)
 - [File](File)
 - [Message](Message)
